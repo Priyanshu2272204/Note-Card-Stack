@@ -98,4 +98,4 @@ Your support and feedback are appreciated!
 
 ---
 
-\<p align="center">   \<b>Built with ❤️ using HTML, CSS & JavaScript\</b> \</p>
+**Built with ❤️ using HTML, CSS & JavaScript**
